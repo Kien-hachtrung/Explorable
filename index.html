@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+<!-- HEADING AND TITLE -->
+    <div class="head_container">
+        <h1 class="heading">Why hot flame looks blue?</h1>
+    </div>
+
+    <nav class="navbar bg-1 fg-2" id="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      Understanding Flames
+    </a>
+    <a class="navbar-brand" href="#">
+      Made by Kien
+    </a>
+  </div>
+    </nav>
+    <div class="star_con">
+        <img src="image/OIP.png" alt="" width="750px" height="750px" class="star_img">
+    </div>
+
+    <div class="desc_container hidden">
+        <p>Have you ever noticed that a gas stove produces a blue flame, while a candle produces a yellow-orange flame? <b>Interestingly</b>, the colour of a flame can tell us a lot about how combustion occurs and how much energy is released. But why are very hot flames usually blue?</p>
+    </div>
+      <!-- SECTION 1 =============================================== -->
+        <div class="subHead1">
+        COMBUSTION AND OXYGEN
+      </div>
+      
+    <div class="section1_container">
+
+        <div class="section1_content">
+            <div class="para_container para1 hidden">
+                <p>Combustion is a chemical reaction in which a fuel reacts with oxygen, releasing energy in the form of <span class="highlight_orange">heat and light</span>.</p>
+
+                <p>For example, when natural gas burns on a stove, methane reacts with oxygen in the air to produce carbon dioxide and water.</p>
+            </div>
+
+            <div class="combustion_demo hidden">
+                <div class="demo_scene" aria-label="Combustion diagram">
+                    <div class="oxygen_molecule" aria-hidden="true">
+                        <span>O</span>
+                        <i></i>
+                        <span>O</span>
+                    </div>
+                    <div class="flame" aria-hidden="true">
+                        <span class="flame_outer"></span>
+                        <span class="flame_inner"></span>
+                    </div>
+                    <div class="energy_output" aria-hidden="true">
+                        <span class="energy_light energy">✦ <b>Light</b></span>
+                        <span class="energy_heat energy">↗ <b>Heat</b></span>
+                    </div>
+                    <div class="flame_base" aria-hidden="true"></div>
+                </div>
+                <div class="oxygen_control">
+                    <div class="slider_heading">
+                        <label for="oxygen-slider">Oxygen supply</label>
+                        <output id="oxygen-level" for="oxygen-slider"></output>
+                    </div>
+                    <input id="oxygen-slider" type="range" min="0" max="100" value="0" aria-describedby="oxygen-hint">
+                    <div class="slider_labels" id="oxygen-hint">
+                    </div>
+                </div>
+            </div>
+            <div class="para_container para2 hidden"> 
+                Oxygen determines how completely fuel
+                burns, affecting the products formed
+                and the <b>appearance</b> of the flame.
+            </div>
+            
+
+        </div>
+        <div class="ssubTitle1 hidden">Two Types of Combustion </div>
+        
+        <div class="sub_container1">
+            <div class="para_container exp_para hidden">
+                <div class="exp_title">
+                    Incomplete Combustion
+                </div>
+                <p>Occurs when sufficient oxygen is
+                <u>available</u>, producing carbon dioxide
+                and water.</p>
+                <img src="https://housekeepingbay.com/wp-content/uploads/2021/07/How-to-Fix-Orange-Flame-On-a-Gas-Stove.jpg" alt="yellow flame img" width="500px" class="flame_img">
+            </div>
+            <div class="para_container exp_para hidden">
+                <div class="exp_title">
+                    Complete Combustion
+                </div>
+                    <p>Occurs when oxygen is <u>limited</u>,
+                    potentially producing carbon monoxide
+                    and soot.
+                    </p>
+                    <img src="https://img.freepik.com/premium-photo/modern-kitchen-stove-cook-with-blue-flames-burning_641503-176195.jpg" alt="yellow flame img" width="500px" class="flame_img">
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 2 =============================================== -->
+<div class="subHead1" style="margin-top: 150px;">
+    FORMATION OF SOOT
+</div>
+    <div class="section2_container">
+            <div class="para_container hidden para21">
+        <b>Soot</b> is a black, powdery substance made mainly of tiny carbon particles, produced when fuels undergo incomplete combustion.
+        </div>
+        <div class="subsection_container">
+            <div class="para_container hidden" style="font-size: 25px;">
+            When soot particles are heated to very high temperatures, they begin to glow and emit <span class="highlight_orange">yellow-orange light</span>. This process is called incandescence and is responsible for the bright yellow appearance of many flames.
+        </div>  
+            <div class="para_container hidden">
+                <img src="https://cdn.labmanager.com/assets/image/53128/soot-m.jpg" alt="soot img">
+            </div>
+        </div>
+
+        <div class="down-arrow hidden"></div>
+
+        <div class="subsection2_container">
+            <div class="flip_card_container">
+            <button class="flip_card hidden" type="button" aria-pressed="false">
+                <span class="flip_card_inner">
+                    <span class="flip_card_face flip_card_front">
+                        <img src="https://www.stovepedia.com/wp-content/uploads/2022/10/Yellow-Flame-On-Gas-Stove.jpg" alt="yellow flame img" width="300px" height="175px">
+                        <span>Click to find out</span>
+                    </span>
+                    <span class="flip_card_face flip_card_back">
+                        When oxygen is insufficient, incomplete combustion produces soot particles that glow yellow when heated.
+                    </span>
+                </span>
+            </button>
+        </div>
+
+        <div class="flip_card_container">
+            <button class="flip_card hidden" type="button" aria-pressed="false">
+                <span class="flip_card_inner">
+                    <span class="flip_card_face flip_card_front">
+                        <img src="https://img.freepik.com/premium-photo/blue-flame-burning-stove-top-generative-ai_946522-15148.jpg" alt="blue flame img" width="300px">
+                        <span>Click to find out</span>
+                    </span>
+                    <span class="flip_card_face flip_card_back">
+                        When sufficient oxygen is supplied, more complete combustion occurs, producing little to no soot and a blue flame.
+                    </span>
+                </span>
+            </button>
+        </div>
+        
+    </div>
+
+    <div class="sub_desc hidden">
+        We've already learned about blue flame, but what about <b>blue star?</b>
+    </div>
+
+
+
+    <script src="script.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
