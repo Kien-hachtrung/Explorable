@@ -2,7 +2,7 @@
 
 body{
     background-color: black;
-    height: 5000px;
+    height: 6200px;
     overflow-x: hidden;
     color:white
 }
@@ -368,6 +368,9 @@ body{
 .highlight_orange{
     color: orange;
 }
+.highlight_cyan{
+    color: cyan;
+}
 
 @media (max-width: 760px) {
     .head_container {
@@ -554,4 +557,99 @@ body{
     font-family: "Fredoka", sans-serif;
     font-size: 30px;
     margin: 0  auto;
+}
+
+.section3_container{
+    display: flex;
+    width: 1500px;
+    margin: 100px auto;
+}
+.para31{
+    width: 1000px;
+}
+
+.para32{
+    width: 1500px;
+    margin: 0 auto;
+}
+
+.wavelength_demo{
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
+    width: 1500px;
+    margin: 32px auto 0;
+    padding: 24px;
+    border-radius: 16px;
+    background-color: #121826;
+}
+
+.wavelength_toggle{
+    min-width: 104px;
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 999px;
+    background-color: #e89a35;
+    color: #15121a;
+    font: 700 15px "Commissioner", sans-serif;
+    cursor: pointer;
+    transition: background-color 400ms ease, transform 200ms ease;
+}
+
+.wavelength_toggle:hover{
+    transform: translateY(-2px);
+}
+
+.wavelength_toggle:focus-visible{
+    outline: 3px solid #fff;
+    outline-offset: 4px;
+}
+
+.wavelength_demo.is_hot .wavelength_toggle{
+    background-color: #45b8ff;
+}
+
+.wavelength_wave{
+    display: block;
+    width: 100%;
+    overflow: visible;
+}
+
+.wavelength_path{
+    fill: none;
+    stroke-width: 7;
+    stroke-linecap: round;
+    transition: opacity 450ms ease;
+}
+
+.wavelength_long{
+    stroke: #ffb347;
+}
+
+.wavelength_short{
+    stroke: #58c5ff;
+    opacity: 0;
+}
+
+.wavelength_demo.is_hot .wavelength_long{
+    opacity: 0;
+}
+
+.wavelength_demo.is_hot .wavelength_short{
+    opacity: 1;
+}
+
+@media (max-width: 760px){
+    .wavelength_demo{
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+}
+
+.end_container{
+    font-family: "Fredoka", sans-serif;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 300px;
 }

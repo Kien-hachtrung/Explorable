@@ -68,3 +68,14 @@ if (oxygenSlider && oxygenLevel && demoScene && oxygenMolecule && flame && energ
     oxygenSlider.addEventListener("input", updateCombustionDemo);
     updateCombustionDemo();
 }
+
+const wavelengthDemo = document.querySelector(".wavelength_demo");
+const wavelengthToggle = document.querySelector(".wavelength_toggle");
+
+if (wavelengthDemo && wavelengthToggle) {
+    wavelengthToggle.addEventListener("click", () => {
+        const isHot = wavelengthDemo.classList.toggle("is_hot");
+        wavelengthToggle.setAttribute("aria-pressed", String(isHot));
+        wavelengthToggle.textContent = isHot ? "Cooler" : "Hotter";
+    });
+}
