@@ -2,9 +2,21 @@
 
 body{
     background-color: black;
-    height: 6200px;
+    min-height: 100vh;
+    height: auto;
     overflow-x: hidden;
-    color:white
+    color:white;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img,
+svg {
+    max-width: 100%;
 }
 /* STAR =================================================*/
 .glistening-stars {
@@ -63,7 +75,7 @@ body{
 }
 /* ============================================================ */
 .heading {
-    font-size: 125px;
+    font-size: clamp(64px, 8vw, 125px);
     font-family: "Fredoka", sans-serif;
     color: white;
     animation: wiggle 1s ease-in-out infinite;
@@ -84,7 +96,7 @@ body{
 .head_container {
     display: flex;
     position: absolute;
-    width: 1000px;
+    width: min(1000px, calc(100% - 32px));
     left: 50%;
     transform: translateX(-50%);
     padding-top: 400px;
@@ -372,7 +384,7 @@ body{
     color: cyan;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
     .head_container {
         padding-left: 6%;
         padding-top: 220px;
@@ -415,7 +427,7 @@ body{
 .section1_container{
     display: flex;
     flex-direction: column;
-    width: 1200px;
+    width: min(1200px, calc(100% - 32px));
     margin: 0 auto;
 }
 .ssubTitle1{
@@ -561,15 +573,20 @@ body{
 
 .section3_container{
     display: flex;
-    width: 1500px;
+    width: min(1500px, calc(100% - 32px));
     margin: 100px auto;
 }
+.section3_container > img {
+    width: min(626px, 35%);
+    height: auto;
+    object-fit: contain;
+}
 .para31{
-    width: 1000px;
+    width: min(1000px, 65%);
 }
 
 .para32{
-    width: 1500px;
+    width: min(1500px, calc(100% - 32px));
     margin: 0 auto;
 }
 
@@ -578,7 +595,7 @@ body{
     grid-template-columns: auto minmax(0, 1fr);
     align-items: center;
     gap: 32px;
-    width: 1500px;
+    width: min(1500px, calc(100% - 32px));
     margin: 32px auto 0;
     padding: 24px;
     border-radius: 16px;
@@ -640,7 +657,7 @@ body{
     opacity: 1;
 }
 
-@media (max-width: 760px){
+@media (max-width: 900px){
     .wavelength_demo{
         grid-template-columns: minmax(0, 1fr);
         gap: 16px;
@@ -652,4 +669,279 @@ body{
     font-size: 30px;
     text-align: center;
     margin-top: 300px;
+}
+
+@media (max-width: 900px) {
+    body {
+        min-width: 0;
+    }
+
+    #navbar {
+        min-height: 64px;
+        padding: 8px 12px;
+        background: rgba(0, 0, 0, 0.92);
+        backdrop-filter: blur(8px);
+    }
+
+    #navbar .container-fluid {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    #navbar .navbar-brand {
+        font-size: 14px;
+        line-height: 1.2;
+        white-space: normal;
+        text-align: right;
+    }
+
+    #navbar .navbar-brand:first-child {
+        text-align: left;
+    }
+
+    .star_con {
+        padding-top: 24px;
+    }
+
+    .star_img {
+        display: block;
+        width: min(390px, 100%);
+        height: auto;
+    }
+
+    .head_container {
+        width: calc(100% - 32px);
+        max-width: none;
+        left: 50%;
+        top: 0;
+        padding: 0;
+        margin: 0;
+        transform: translate(-50%, 170px);
+        white-space: normal;
+        text-align: center;
+        pointer-events: none;
+    }
+
+    .heading {
+        width: 100%;
+        margin: 0;
+        font-size: clamp(38px, 12vw, 52px);
+        line-height: 0.95;
+        text-wrap: balance;
+    }
+
+    .desc_container {
+        width: calc(100% - 32px);
+        margin: 24px auto 0;
+        padding: 0;
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .subHead1,
+    .subHead1[style] {
+        height: auto;
+        min-height: 88px;
+        margin-top: 64px !important;
+        padding: 18px 16px;
+        font-size: clamp(28px, 8vw, 38px);
+        line-height: 1.05;
+        text-align: center;
+    }
+
+    .section1_container,
+    .section1_content,
+    .section2_container,
+    .section3_container,
+    .para31,
+    .para32,
+    .wavelength_demo {
+        width: calc(100% - 32px);
+        max-width: 520px;
+    }
+
+    .section1_container {
+        margin: 0 auto;
+    }
+
+    .section1_content {
+        grid-template-columns: 1fr;
+        margin-top: 32px;
+    }
+
+    .para_container,
+    .para1,
+    .para2,
+    .para21,
+    .para31,
+    .para32 {
+        width: 100%;
+        min-height: 0;
+        margin: 0;
+    }
+
+    .para_container {
+        font-size: 18px;
+        padding: 20px;
+    }
+
+    .para2 {
+        margin-top: 0;
+    }
+
+    .combustion_demo {
+        padding: 12px 14px 16px;
+    }
+
+    .demo_scene {
+        height: 190px;
+    }
+
+    .energy_output {
+        left: 67%;
+        font-size: 12px;
+    }
+
+    .ssubTitle1 {
+        margin: 64px 0 24px;
+        font-size: 34px;
+        line-height: 1.1;
+        text-align: center;
+    }
+
+    .sub_container1 {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .exp_para {
+        width: 100%;
+    }
+
+    .exp_title {
+        font-size: 28px;
+    }
+
+    .flame_img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .section2_container {
+        max-width: 520px;
+        margin: 64px auto 0;
+        gap: 48px;
+    }
+
+    .para21,
+    .sub_desc {
+        font-size: 20px;
+    }
+
+    .subsection_container {
+        flex-direction: column;
+        width: 100%;
+        margin: 0;
+        gap: 16px;
+    }
+
+    .subsection_container > .para_container {
+        width: 100%;
+    }
+
+    .subsection_container img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .down-arrow {
+        width: 82px;
+        height: 68px;
+    }
+
+    .subsection2_container {
+        width: 100%;
+        gap: 16px;
+    }
+
+    .flip_card_container {
+        flex-basis: 100%;
+        max-width: 420px;
+        width: 100%;
+    }
+
+    .flip_card {
+        height: 220px;
+    }
+
+    .flip_card_face {
+        padding: 18px;
+        font-size: 18px;
+    }
+
+    .flip_card_front img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        max-height: 150px;
+        object-fit: cover;
+    }
+
+    .sub_desc {
+        margin: 0;
+        text-align: center;
+    }
+
+    .section3_container {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        margin: 64px auto 0;
+    }
+
+    .section3_container > img {
+        width: min(320px, 90%);
+        height: auto;
+    }
+
+    .section3_container .para31 {
+        margin: 0;
+    }
+
+    .section3_container .para31 p {
+        margin-top: 24px !important;
+    }
+
+    .para32 {
+        max-width: 520px;
+        margin: 32px auto 0;
+    }
+
+    .wavelength_demo {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+        margin: 32px auto 0;
+        padding: 16px;
+    }
+
+    .wavelength_toggle {
+        width: 100%;
+    }
+
+    .end_container {
+        width: calc(100% - 32px);
+        max-width: 520px;
+        margin: 120px auto 48px;
+        font-size: 21px;
+        line-height: 1.5;
+    }
+
+    .end_container p {
+        margin-top: 20px !important;
+    }
 }
